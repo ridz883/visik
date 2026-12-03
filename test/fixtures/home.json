@@ -1,0 +1,715 @@
+{
+ "shelves": [
+  {
+   "id": "ytm-shelf-0-the-holiday-season",
+   "title": "The holiday season",
+   "items": [
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY",
+     "title": "Christmas Hits",
+     "artist": "Bing Crosby",
+     "thumbnail": "https://yt3.googleusercontent.com/rxBhiakourW7eVAdmEtdgGjQ1B7_a0ymD0w39U_vIMiziBb-5fiN7mI9SsX8poDDzffqnAXAF4vaTxY=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_l39bpxtMK-nGlOep-fF0yW_rFTdG0P5Ig",
+     "title": "Classic Christmas",
+     "artist": "Bing Crosby",
+     "thumbnail": "https://yt3.googleusercontent.com/cZIq7drK254CVRHMQufrOXYA6PP6EAdZXw0ikjgwo-zikrVWr5f1au8yWpgnGSZiQ5tU5aYHdVsWgMc=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY",
+     "title": "Cozy Christmas",
+     "artist": "Laufey",
+     "thumbnail": "https://yt3.googleusercontent.com/sxYnCDhR_ssx4NiPW6b7FScmghBKQIvbrO6p2RxcIBbzLArgsw6rLzkd7q8NNU-iDr0g2tnaxKgI_N0=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA",
+     "title": "Never-Ending Christmas",
+     "artist": "Michael Bublé",
+     "thumbnail": "https://yt3.googleusercontent.com/OWBq2ijmk8giqV5hGwhhpJb-wihh79xOhMOIS2Z9UGvk8yctbzmJSx8-wNY9wfEHuhv6CXQl67x6C1m8=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-1-song-mixes",
+   "title": "Song mixes",
+   "items": [
+    {
+     "videoId": "5F28ye50-Kc",
+     "title": "Teh Hijau",
+     "artist": "Tulus",
+     "artists": [
+      {
+       "artistId": "UC_DHlXllTSMB8pTC38_leFg",
+       "name": "Tulus"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_RVAbNZdUasD",
+      "name": "Teh Hijau"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/xrGDyYO3umAVFdsdyIM2G451xiAxCD6haJkCQel6TQlqE-XsEUCGsj_Q5Er4YjFpjWqv-_Ze-VaPPL0j=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "BLQPNaBklGA",
+     "title": "Negoro Angin",
+     "artist": "Denny Caknan",
+     "artists": [
+      {
+       "artistId": "UCrXRY_7SVVmc6TykwhRGUNQ",
+       "name": "Denny Caknan"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_Td7gsVHlRUa",
+      "name": "Negoro Angin"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/qVb_uk5JJ-FyTIoESoeL080jtUIIvjdN-aQbRtUTREMMsenXd-txpbgtYaoYi5t3G7h_GBwT79zD5ppkEA=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "Z3J1eH2E99w",
+     "title": "Culik Aku Dong",
+     "artist": "Nisa Fauzia",
+     "artists": [
+      {
+       "artistId": "UCogIkbOtF9Ydrv4TchYlBrQ",
+       "name": "Nisa Fauzia"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_PY30WGC3r2S",
+      "name": "Nisa Fauzia Mix (Bukan Kaleng kaleng)"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/8urctvIYX9mSL10e_p93BBSi5r-Deuncww_CBrAKm4uguDY9dMeBfOW__3fP9YPp8zjxswcs2aOWDx5E=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "D0fzGl640wE",
+     "title": "Jangan Paksa Rindu",
+     "artist": "Ifan Seventeen",
+     "artists": [
+      {
+       "artistId": "UCb_E36en08Yl0gB-oHWPXPg",
+       "name": "Ifan Seventeen"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_3S0VBWAygjR",
+      "name": "Jangan Paksa Rindu"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/EhJCP_-PRh3_78t1fSouQ7D3mrBszq3mmXSc1JRxawuMr8C3Gq0bKC--XP1dXp4KW8UdLX09LXba8F4=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-2-feeling-happy",
+   "title": "Feeling happy",
+   "items": [
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_l5fqcqrL-bmWMGgd4Zot1VCpeU0tjtbLY",
+     "title": "Feelin' Good in the '00s",
+     "artist": "Britney Spears",
+     "thumbnail": "https://yt3.googleusercontent.com/ur1AJiVIp8OKRJdqVz-T3dGGC1x7hrhZ61pYukRyjVoTg1887NXTJvzYoR1AbB2TLer_P2qSCIWuU_A=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_mnGtWbFwTECRAxxiePtn7X5GOP1ZODjGw",
+     "title": "Country Family ",
+     "artist": "Luke Combs",
+     "thumbnail": "https://yt3.googleusercontent.com/0rvGbUaBBoPJp1WT3448vC_sM-jUC_iTdcZJYftSbsrLqsQGx0-9WTEO9-R1x86ELLFQNtHvqoTahQ=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_lWy02cQBnTVTlwuRauaGKeUDH3L6PXNxI",
+     "title": "Feel-Good Classic Rock",
+     "artist": "Creedence Clearwater Revival",
+     "thumbnail": "https://yt3.googleusercontent.com/r3Ti5V6f8r4kXDSa8MRds5qLYnil-HPOYMYy0J1B2V3Ffg0NPw6SKtjCV-izF9xFFdAlqZEWedEc0nKI=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_k55dr3aIuJp9SGKzApiPh3HYh8omC-0SI",
+     "title": "Feelin' Good in the '90s",
+     "artist": "Gin Blossoms",
+     "thumbnail": "https://yt3.googleusercontent.com/rs411iX1DKJFSxyYF23OxbdLXCzHfifsuXnyqa7yRjZPvd65lLL-LruGdekGlNxObJmCj68hp-5stPlU=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-3-trending-community-playlists",
+   "title": "Trending community playlists",
+   "items": [
+    {
+     "type": "PLAYLIST",
+     "playlistId": "PLJLwaobNxboOPvaGxA_5JKp4JSLGqavIQ",
+     "title": "Vibe: Clean & Feel-Good",
+     "artist": "SHUBH9899",
+     "thumbnail": "https://yt3.googleusercontent.com/d9vQixZ1A3JtXd8ErW223NMg882VbkI6fW6alb_du3WOdF65EzPN2-7AQbsPjnATVxlcWN4wuw=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "PLse1AzEOESWSm9VpfEo0Z5jltivv7-vXf",
+     "title": "70s Rock Essentials",
+     "artist": "S R",
+     "thumbnail": "https://yt3.ggpht.com/JEvFQflbT2HOI4ImsDz1EKLxrqQxrw6zYKclzau1uVwtthWBKTI1MCCh_f1f1oe3J7KpU05eAgI=s576",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "PLYyuzqyr0zjx2KdlG_TaygQBxOqLfJchS",
+     "title": "1990's-2000's Rock",
+     "artist": "xScotty2Hottyx",
+     "thumbnail": "https://yt3.googleusercontent.com/mTZMLOdgngsyZmYIF8UOeq5df68US2g0cU8Y-7EiLiaY5CNAD9sMAj5KVCviJThzn1PTeLtMCXA=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "PLRHBIfBifUy4_i84p1zM14mUh739Ktvhb",
+     "title": "Old school rap",
+     "artist": "Mr.Miyagido & friends",
+     "thumbnail": "https://yt3.googleusercontent.com/klkLnC0ZqU26dhc6qzfnwL9DMcS1ZXkHyw4XzLIyS2RQ-qd4xLs5n-9gMsbdcgwmqwSUmVDJBzo=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-4-all-time-essentials",
+   "title": "All-time essentials",
+   "items": [
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_nZiG9ehz_MQoWQxY5yElsLHCcG0tv9PRg",
+     "title": "Classic Rock's Greatest Hits",
+     "artist": "Led Zeppelin",
+     "thumbnail": "https://yt3.googleusercontent.com/w8QDcpITg-64iylxia0Z4oWzbmlkHdSeSNyGslc_0ZcJgCtgLHkhugunsDRh_t87UQadn_si6-gPpvI=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_lc4yBYpywmmgjplkuzYxzUgLJ8UvDKUUk",
+     "title": "Salsa Mix",
+     "artist": "Marc Anthony",
+     "thumbnail": "https://yt3.googleusercontent.com/I98b7GVfTUXNbr5UQY0FZgXuUJp4W9VFm1woTe1ds73Jqa3JBRj2HWfEmJXTdWUEG-74epfV17DwGnE=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_kw2wIlEv9llILhO0qoMTLsBBhmjzuibAc",
+     "title": "All-Time Hip Hop Hits",
+     "artist": "JAŸ-Z",
+     "thumbnail": "https://yt3.googleusercontent.com/lFM71dt9Ze8yErnr6uJq723WIjH_22QXFJ5qeBqog3_6SNKAS-NfPVfVg1snX6fGMSIt2010v5Ox5Nk=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_kZFOUXnpa_oJMql3vYc-jq6yVxwqhdkrM",
+     "title": "Timeless Gospel Hits",
+     "artist": "Kirk Franklin",
+     "thumbnail": "https://yt3.googleusercontent.com/AVTgDQtFaMbYbz1IZ7QKwwTUKsB9tQQQFLSbMd6JfB_HI1J_3Cjo6kYxXOWe9YwW7dRb9g7RcZLIrQ=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-5-pump-it-up",
+   "title": "Pump it up",
+   "items": [
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_kN4eY_ibobGvCBwIJGEGpDjuwzYHIG_iE",
+     "title": "'00s Hip Hop Party",
+     "artist": "Ludacris",
+     "thumbnail": "https://yt3.googleusercontent.com/JqyDHEZgKpw0y8rVIoUbcfQP0SUuLcZHnJbN40hHBXZNZvnaxm9exoLfcySIMoGEep1X9sm-ADBIMw=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_l6kL_b50WBydgZr18yRk1axaBan0R6hAk",
+     "title": "'80s Dance",
+     "artist": "Michael Jackson",
+     "thumbnail": "https://yt3.googleusercontent.com/kbMgXGEW3SZZLZF0htRZgf0yKp6SJzN0c8MriH0l8MguI7xDgZ_-7lkdGNROxD07af8U6BaJTImoGqzW=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_mVJ3RRi_YBfUJnZnQxLAedQQcXHujbUcg",
+     "title": "Pump-Up Pop",
+     "artist": "Dua Lipa",
+     "thumbnail": "https://yt3.googleusercontent.com/PiHeLTzGupMv0PkTI0dg-sstkzOx8yNkBOEfV67yP_sUkJtXLRk4JO8dwhz18rZAz9gHJSAGHeztsJ4=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_k1VVBVsS6pu1pVkYZK2B0EWic3i4j_TY4",
+     "title": "Beast Mode Hip-Hop",
+     "artist": "Drake",
+     "thumbnail": "https://yt3.googleusercontent.com/RrVuu6-b8X8qNlky5QlIvb69f0HF1MdSlU_7HrCMumJ93DEC5ZGE2gRGY0Rc68Uc9kW_rWgShRraio0=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-6-throwbacks",
+   "title": "Throwbacks",
+   "items": [
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_lRZPrRiskUd_P0ld4JdIZNxOmqFVWOZIU",
+     "title": "Yacht Rock Classics",
+     "artist": "Fleetwood Mac",
+     "thumbnail": "https://yt3.googleusercontent.com/PkxHm9XmdLDyWZ-jGGfs6NS7JTaTs8vS4XtKXlLDIudIJ6MtIFdTv1H-CCG2y-httcq7F9zFjY57kODU=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_kpxnNxJpPZjLKbL9WgvrPuErWkUxMP6x4",
+     "title": "'90s Country",
+     "artist": "Alan Jackson",
+     "thumbnail": "https://yt3.googleusercontent.com/BUXcuUBXYDWPE0uKGJV4yBoI3MrCq5VN_uTx8N5Xt48oSm_3iEZo0-qYq1MRUvJMKGHQ4V32mAQ_tIw=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_nwiihKFMxWvkwG-hJlHX0VxKYFlbL3Muk",
+     "title": "'00s Pop Divas",
+     "artist": "Britney Spears",
+     "thumbnail": "https://yt3.googleusercontent.com/mG_TKsa__xpemLwiNibFN8qRFqzNU_iVGQ5pr-JsgJ3CsEl7YPXiOEDRewTYmYokI4LZgvZ_pWyxlDE=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_m8tb7ahoXoyC82BkVgvWpJo2TUw8VnrlI",
+     "title": "'70s Rock",
+     "artist": "Led Zeppelin",
+     "thumbnail": "https://yt3.googleusercontent.com/nJGiSJsB3AaHyxsOiHivjVuvWHYc_t5-eW6IB64qy14YbMxwyNAeWnAQMfyKb_S6Mi_6zG4Mkul7GFU=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-7-irresistible-sing-alongs",
+   "title": "Irresistible sing-alongs",
+   "items": [
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_legzBwc-1CVVWXeVLP33uP3aH_nfE_nqQ",
+     "title": "Oldies Out Loud",
+     "artist": "The Beatles",
+     "thumbnail": "https://yt3.googleusercontent.com/b5rEiumMtrHqtDPsT4cPhrnGjAWgWo7uuxtMI05hMKj8VkITPJ1PgKrMr1_-Nk6ihVi3qhy_S5FDmg=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_nPdmGecdJRaqPu4e-8J_f0Hon62LgsnUs",
+     "title": "Ultimate Karaoke Party",
+     "artist": "Rihanna",
+     "thumbnail": "https://yt3.googleusercontent.com/IQLjv3odjuNorD2riwG2FCHLGEFAbxDjAaL47kT4F1mW1ED9gqt9c75TgXxsSjchnX43WJ1G3vmSE5g=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_lf8okgl2ygD075nhnJVjlfhwp8NsUgEbs",
+     "title": "'80s Sing-Alongs",
+     "artist": "Whitney Houston",
+     "thumbnail": "https://yt3.googleusercontent.com/0hg95IYgRG0OLyLReQPFXQqo6DIrrW-YDux7NNdW-ybxgXxzI-_9h8tmID-cavgcpnE1yidpGc9LQ7Y=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    },
+    {
+     "type": "PLAYLIST",
+     "playlistId": "RDCLAK5uy_nMMt9DKMWp-4hsENTRx4ziH6Z9ESmkgsw",
+     "title": "'90s Sing-Alongs",
+     "artist": "The Notorious B.I.G.",
+     "thumbnail": "https://yt3.googleusercontent.com/3kDura43V_KlnSW3cQPzA7Sss-xOG4mmRO5ZfNlYys3Wc3FEuFPZtNxBCGPNGvH_UtMSlddz58tEvbg=w360-h360-l90-rj",
+     "kind": "PLAYLIST"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-8-trending-songs-for-you",
+   "title": "Trending songs for you",
+   "items": [
+    {
+     "videoId": "HLe4LtBFVQs",
+     "title": "Pundhutna Rembulan",
+     "artist": "Denny Caknan",
+     "artists": [
+      {
+       "artistId": "UCrXRY_7SVVmc6TykwhRGUNQ",
+       "name": "Denny Caknan"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_wQJVcxJ5hYB",
+      "name": "Pundhutna Rembulan"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/TS8BPQV6-QhpdPxIXfdMaxcO9QfgDTBn1oBEGTvwrBp2tKY1lFwFflx4a1wAI3lCYS4ClfpiUjdTbg6r=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "rZ6xFQA9og0",
+     "title": "Ngamen 88",
+     "artist": "Jeyma Monica",
+     "artists": [
+      {
+       "artistId": "UCFAoslxAx04SAVEDrJpnTlQ",
+       "name": "Jeyma Monica"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_jwZgQsUFpSO",
+      "name": "Ngamen 88"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/WkNos1XXylVYwkHnkVmRJ5CXW5T5PWqPr8KZRCsltReZjfpQgbh0-Qwy1p5mb3iD0Rvqd0uTwOB20Oo=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "hKVTfFu8-lk",
+     "title": "Siapa Di Hatimu (feat. Ajeng Febria)",
+     "artist": "Maulana Ardiansyah",
+     "artists": [
+      {
+       "artistId": "UCOsToLajO_vAuE31PQwVvBw",
+       "name": "Maulana Ardiansyah"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_owQgWgkFrbE",
+      "name": "Siapa Di Hatimu"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/dLGZLZjQc5VU8_yxfEHx8xVcST0FwmcWOT5knEDu35-g_pH7H2zqbnypceu1VZTcQMawu4ptkD0bB14=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "gq1gYCHNAzw",
+     "title": "NONA KAKA SAYANG",
+     "artist": "IKI DANO",
+     "artists": [
+      {
+       "artistId": "UCQ-hqiOshzCkLrbBzKChKHw",
+       "name": "IKI DANO"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_PMKcLFfY00M",
+      "name": "NONA KAKA SAYANG"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/amn0I7nzkWGPF4y6I1Xzpbqo7YaBl_i2AIVY_NoDB8iDNhjCt6I43r9S1UE5ZwU58y4nSWPAbNdlCNUU=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-9-new-releases",
+   "title": "New releases",
+   "items": [
+    {
+     "type": "ALBUM",
+     "albumId": "MPREb_TINpB57piQG",
+     "playlistId": "OLAK5uy_k9Xp2-idUkhU7m7uDVMn8pPJg-LYwwxkg",
+     "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+     "artist": "Grand Theft Auto VI",
+     "artists": [
+      {
+       "artistId": "UCJ97ksybdciBBv7xsFSK6HA",
+       "name": "Grand Theft Auto VI"
+      }
+     ],
+     "year": null,
+     "thumbnail": "https://yt3.googleusercontent.com/wSeM_CFdxBOWkA26uiVcmIGhsfwRtoU3QFaXRZm7i3BQnjm_H6HkQXhSX7QmF3oUjiWNOftVM86dBMKT=w360-h360-l90-rj",
+     "kind": "ALBUM"
+    },
+    {
+     "type": "ALBUM",
+     "albumId": "MPREb_Ku2lO5M0swo",
+     "playlistId": "OLAK5uy_mE_2TOgwTMjeHWPcldfVwO6xalinV_Y3o",
+     "title": "Benci Untuk Mencinta",
+     "artist": "Rio Febrian",
+     "artists": [
+      {
+       "artistId": null,
+       "name": "Rio Febrian"
+      }
+     ],
+     "year": null,
+     "thumbnail": "https://yt3.googleusercontent.com/MAQZ0aYbp9nedJQ944ckgH706wLI1K3_i76bevRavDVnO8LliYg2xylJ-p2xfrEVQKTp_Bmy5dyUL84=w360-h360-l90-rj",
+     "kind": "ALBUM"
+    },
+    {
+     "type": "ALBUM",
+     "albumId": "MPREb_8BgLhLLmlah",
+     "playlistId": "OLAK5uy_lQYQn_HFowiCs-h7ilj5aLa8H33BcXEBU",
+     "title": "Memory Jar",
+     "artist": "Ruth Garcia",
+     "artists": [
+      {
+       "artistId": "UCAAYmVn53fuViS0yqqPifwQ",
+       "name": "Ruth Garcia"
+      }
+     ],
+     "year": null,
+     "thumbnail": "https://yt3.googleusercontent.com/-5oBKEk7DsFqtqZIRYZwsQ54ZquBK9S56FS5lwzvdAid1ZfcoiB4Xc4aHB6g9pvQNkyzb2md9oCJXYrk=w360-h360-l90-rj",
+     "kind": "ALBUM"
+    },
+    {
+     "type": "ALBUM",
+     "albumId": "MPREb_DPIee9bWroA",
+     "playlistId": "OLAK5uy_kE0bYOvpi8msM9RcjKM9Ywa7j1CYsI5EE",
+     "title": "Menyambut Matahari",
+     "artist": "Endah N Rhesa",
+     "artists": [
+      {
+       "artistId": "UC7JEBDZX_vR_ArqaU-tXkRw",
+       "name": "Endah N Rhesa"
+      }
+     ],
+     "year": null,
+     "thumbnail": "https://yt3.googleusercontent.com/bs_QRBF1pLHJBKqhd0zw5SPFcyAOU6dc7LkYB4zAwA5qtTbEuXuQrJmr0Ndbd3mrxwm5UfDWzG_sWJ_Q=w360-h360-l90-rj",
+     "kind": "ALBUM"
+    }
+   ]
+  },
+  {
+   "id": "ytm-shelf-10-covers-and-remixes",
+   "title": "Covers and remixes",
+   "items": [
+    {
+     "videoId": "iLat8Ly2O1M",
+     "title": "Terbelah Jadi Dua",
+     "artist": "Jeyma Monica",
+     "artists": [
+      {
+       "artistId": "UCFAoslxAx04SAVEDrJpnTlQ",
+       "name": "Jeyma Monica"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_MwJSobEprqY",
+      "name": "Terbelah Jadi Dua"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/HF7T09itvCJISgJvQGeeHDKSAMSq3V6g8b7m0NL7THT1wdCupVJ9aMFqczyIo1r2h-8FQPYUoLjpMWuj=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "eMORGws_SWM",
+     "title": "Pulung",
+     "artist": "Denny Caknan",
+     "artists": [
+      {
+       "artistId": "UCrXRY_7SVVmc6TykwhRGUNQ",
+       "name": "Denny Caknan"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_fU4jJNaJF1N",
+      "name": "Pulung"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/hTs6leowBJYmxmoHXsbzQqVmGdzwWhLNeUnFdnciKIiYSkyiaCvJIlUKiL1mz2fjjHUoeToSluV2m0TL=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "jrOhNe4p6SU",
+     "title": "Mustahil",
+     "artist": "Robi DA7",
+     "artists": [
+      {
+       "artistId": "UCj55SwkWwuzitcC6Px4KeQQ",
+       "name": "Robi DA7"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_z43rR5FKyfe",
+      "name": "Mustahil"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/qEO5sJHxoosJctUZS6aoDfQfqdS0GO91HibNTR8UZNhtiMiVMyRztHSUtYEw8lpd0f95O9tgEaL-7S9b=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    },
+    {
+     "videoId": "F24imqnku3Q",
+     "title": "Gandeng Dua (feat. Nang Style)",
+     "artist": "MasdanRimex",
+     "artists": [
+      {
+       "artistId": "UCkoEjyDXZLOr4Q9SKRtKy-A",
+       "name": "MasdanRimex"
+      }
+     ],
+     "album": {
+      "albumId": "MPREb_zWtDgDzxs8V",
+      "name": "Gandeng Dua"
+     },
+     "duration": null,
+     "thumbnail": "https://yt3.googleusercontent.com/BBOrHCAKsCLdqmOCpH0Lux1-snnR0Q3ewc42q3d_FM86Jwk-IfIFHxCp2RptGe0tooGlwZWAEr1-oiuu=w360-h360-l90-rj",
+     "type": "SONG",
+     "explicit": false,
+     "kind": "TRACK"
+    }
+   ]
+  }
+ ],
+ "quickPickCandidates": [
+  {
+   "videoId": "Zq1Jg0H5fzc",
+   "title": "everything u are",
+   "artist": "Hindia",
+   "artists": [
+    {
+     "artistId": "UCzhVLh7xVyH3MpqO_KY6SYg",
+     "name": "Hindia"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_jqcy01HQhw5",
+    "name": "Doves, '25 on Blank Canvas"
+   },
+   "duration": 237,
+   "thumbnail": "https://yt3.googleusercontent.com/pP42VdTGrlRG0oCRZdgwhZ57R6CpfWDtewbZ9Mlg6gNoKWAjY4R59sGt_Le_zdWHh6hpNeRobL8aBVxwVQ=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false
+  },
+  {
+   "videoId": "k1BfsO0mxWQ",
+   "title": "Dan...",
+   "artist": "Sheila On 7",
+   "artists": [
+    {
+     "artistId": "UCoy8sTKrImqfSq6TYOSW81A",
+     "name": "Sheila On 7"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_877nTBKAnfk",
+    "name": "Sheila On 7"
+   },
+   "duration": 289,
+   "thumbnail": "https://yt3.googleusercontent.com/h52YQ8oAiGCiZFp5W1RGaj8GQMde1hNmYV7_ad3XgWcygvz7riguymmuvMj2yUoP1qhU2C3zoDJu72w=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false
+  },
+  {
+   "videoId": "V697wAtn6cI",
+   "title": "Nanti Kita Seperti Ini",
+   "artist": "BATAS SENJA",
+   "artists": [
+    {
+     "artistId": "UCuO6wlFQ04dArFZeZdxwtRQ",
+     "name": "BATAS SENJA"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_S5hf0o2iTZA",
+    "name": "Nanti Kita Seperti Ini"
+   },
+   "duration": 210,
+   "thumbnail": "https://yt3.googleusercontent.com/fWMqPQ9ebElRuZVQnNC1JzhbFDu66wLcDpKk2juEhGyRNOjcvL-5AuoLclYuM2c54TeAPSGkHkSkUzEZ=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false
+  },
+  {
+   "videoId": "MUZxZVcZAVA",
+   "title": "Jiwa Yang Bersedih",
+   "artist": "Ghea Indrawari",
+   "artists": [
+    {
+     "artistId": "UCWoBKSc1j2KkPd5j_f8Qfaw",
+     "name": "Ghea Indrawari"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_Wj2b2Jo7cZC",
+    "name": "Berdamai"
+   },
+   "duration": 279,
+   "thumbnail": "https://yt3.googleusercontent.com/un9QseojaUQA4OKlHkqJahA4f6NgpQj0d40DD-A9lniwKJP1Vw6xiUr2JppTUnJedUDmomD6ClrS1gQC=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false
+  },
+  {
+   "videoId": "xnALK28rQ1w",
+   "title": "Bunga Maaf",
+   "artist": "The Lantis",
+   "artists": [
+    {
+     "artistId": "UC2y7ma6PDtevoLxTlZToUoQ",
+     "name": "The Lantis"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_CgZ43s1ZSBX",
+    "name": "Bunga Maaf"
+   },
+   "duration": 253,
+   "thumbnail": "https://yt3.googleusercontent.com/f2SZP64o4ATS_OhnUF9gFhrgjg1dfshG9_hrLVMqJEl8pL7phfLq9zjbV-5KieqJXHKGWb5gRvvG05k=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false
+  },
+  {
+   "videoId": "zCMiAIz8aIs",
+   "title": "Bukan Dia Tapi Aku",
+   "artist": "Judika",
+   "artists": [
+    {
+     "artistId": "UCPLQQRzfvggMf4tQ9KougTQ",
+     "name": "Judika"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_OAGQ5BfVo74",
+    "name": "Setengah Mati Merindu"
+   },
+   "duration": 277,
+   "thumbnail": "https://yt3.googleusercontent.com/YBv0i7OEStvZeK9jpV6vo-OBWhmSlZukmKlPsbvYni1OQW4HMKngCwxhJo3H8E7HdpwZ-LTKboczEjWy=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false
+  }
+ ],
+ "source": "ytmusic-api"
+}

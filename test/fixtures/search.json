@@ -1,0 +1,408 @@
+{
+ "results": [
+  {
+   "videoId": "VyPwEZTIpVc",
+   "title": "Wish You Were Here",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_KoKYvF6j7L5",
+    "name": "The Peace And The Panic"
+   },
+   "duration": 249,
+   "thumbnail": "https://yt3.googleusercontent.com/0bqMrkfILa3JPzcYR2PoHhEj6qXvIxn1e440uz7ilg4fHQ2o4vFsNxpN4QtsVhGuV-Ll-Kjl4SwA1Xc=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "A3du2DGwtuI",
+   "title": "December",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_c6iO4Q4RQWP",
+    "name": "Life's Not Out To Get You"
+   },
+   "duration": 219,
+   "thumbnail": "https://yt3.googleusercontent.com/Xq9SRUvFJ9EP8seXNWrarQ68JJn-_-wyEQcWfEicwmgoxjm0LoIdfhnS_Moaad635FTAVBpVXwUPtTg=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": true,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "IABM9ndIvx8",
+   "title": "A Part of Me (feat. Laura Whiteside)",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_LxNEvHWaIOQ",
+    "name": "Rain in July"
+   },
+   "duration": 190,
+   "thumbnail": "https://yt3.googleusercontent.com/3ereth0kHmd2LVS0x1AQeLraJcfQ4Qjty5TFV-6-cRDA1eUVmSUZwQTfhurDrt3QzrzfxyLLuDd6uIg=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "ncirvDtJpgo",
+   "title": "When You Know ( Live from Lockdown)",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_zG57VuW7cq1",
+    "name": "Live from Lockdown"
+   },
+   "duration": 192,
+   "thumbnail": "https://yt3.googleusercontent.com/kzhzxt5tRHO6IKbiY211t4M8VsZEgK1eZIdL4MvOxRxXyn5ry0e_xI_q6byQUG8BBBTJC1Kk-mjdEpI8=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "LdCUvfsmab0",
+   "title": "In Bloom",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_KoKYvF6j7L5",
+    "name": "The Peace And The Panic"
+   },
+   "duration": 219,
+   "thumbnail": "https://yt3.googleusercontent.com/0bqMrkfILa3JPzcYR2PoHhEj6qXvIxn1e440uz7ilg4fHQ2o4vFsNxpN4QtsVhGuV-Ll-Kjl4SwA1Xc=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "cJAweqrTXAs",
+   "title": "I Couldn't Wait to Leave 6 Months Ago",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_LxNEvHWaIOQ",
+    "name": "Rain in July"
+   },
+   "duration": 143,
+   "thumbnail": "https://yt3.googleusercontent.com/3ereth0kHmd2LVS0x1AQeLraJcfQ4Qjty5TFV-6-cRDA1eUVmSUZwQTfhurDrt3QzrzfxyLLuDd6uIg=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "dDzaDFOOq40",
+   "title": "Meet You There 2.0",
+   "artist": "Busted, Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCkvUgunUCMRPlwFyD4ahONw",
+     "name": "Busted"
+    },
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_9QLP3WiU9Fl",
+    "name": "Meet You There 2.0"
+   },
+   "duration": 203,
+   "thumbnail": "https://yt3.googleusercontent.com/jHeZk1qG8lXye_KIsqWCcjiJAf7kSt4KHsnx4duJ7gEBAwWx-n5If-YWmycXfFcIU42oOiY8aycr0GXZ=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "xBx1GPgXMVs",
+   "title": "Lowlife (Acoustic)",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_wrYtdaBHSrg",
+    "name": "Lowlife (Acoustic)"
+   },
+   "duration": 189,
+   "thumbnail": "https://yt3.googleusercontent.com/q8oVJqfbZuBJFFuq_s5QzFbrc-gOBQ_fQ2IMEeTTv6J3d0Jq0vgurybS-H8MZgbR46yVVRdMl4vCwOqu=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": true,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "Tj3qw7DSHQ8",
+   "title": "We Need More Bricks",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_MJFohHPGFXR",
+    "name": "We Need More Bricks"
+   },
+   "duration": 229,
+   "thumbnail": "https://yt3.googleusercontent.com/rP40iJzGSp7XXqiG1VCeT1k9FTawCSxCqo3Fz9nN6CSK8vs6zWBMHnDDZwUC0zYkThYDdVd33uVglBdRSQ=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "Ju_1UnRhDCk",
+   "title": "Damsel In Distress",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_yIoWJizmV73",
+    "name": "Wishful Thinking"
+   },
+   "duration": 203,
+   "thumbnail": "https://yt3.googleusercontent.com/UEEteFZp4iGyQjTpLu4RUsWdOG8LO8WwR-LzSdGOjGMWxdmx8MRWqGRsAqn31sjihUhxnZY--facwl6Y=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "OTJrevd4MnM",
+   "title": "Don’t Tell Me It’s Over",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_5BbBl8sRZVj",
+    "name": "Don’t Tell Me It’s Over"
+   },
+   "duration": 150,
+   "thumbnail": "https://yt3.googleusercontent.com/0gTZs_pKVogwne4TGofdi5txtiC3ZCKiLzmJOHCThFwM-vzuOopxf1VzMOmBj1dPasVpYRR8JILJdLn7tw=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": true,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "OlnKxDjxdD8",
+   "title": "Over and Over",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_LxNEvHWaIOQ",
+    "name": "Rain in July"
+   },
+   "duration": 176,
+   "thumbnail": "https://yt3.googleusercontent.com/3ereth0kHmd2LVS0x1AQeLraJcfQ4Qjty5TFV-6-cRDA1eUVmSUZwQTfhurDrt3QzrzfxyLLuDd6uIg=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": true,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "lROGjLQQHAg",
+   "title": "December (again) (feat. Mark Hoppus)",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_rJkLmP0XzA0",
+    "name": "December"
+   },
+   "duration": 214,
+   "thumbnail": "https://yt3.googleusercontent.com/tB3gbNLdYJRj_zmkplqIHTKtVHByskJzrEIgK0421qRxDc3oAvkFpGZQRVvdmbHmB_38N8QxSme_tq8=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "IlIZQTRBcks",
+   "title": "What Took You So Long? (Acoustic)",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_bx7wO9Oh1d7",
+    "name": "What Took You So Long? (Acoustic)"
+   },
+   "duration": 218,
+   "thumbnail": "https://yt3.googleusercontent.com/fkCV4UHtw8KZLJJJqTIatvI6hnS84zTSCDJOduVynLkGOuguG-mqd7Nn8N2HJ_PfQWy_aO2B8t_r5jc=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "GjDtJq6lGaU",
+   "title": "Mileage",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_yIoWJizmV73",
+    "name": "Wishful Thinking"
+   },
+   "duration": 160,
+   "thumbnail": "https://yt3.googleusercontent.com/UEEteFZp4iGyQjTpLu4RUsWdOG8LO8WwR-LzSdGOjGMWxdmx8MRWqGRsAqn31sjihUhxnZY--facwl6Y=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "stGsmJL4a2A",
+   "title": "Lime St. (Acoustic)",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_ZVI3a7pPNE5",
+    "name": "Life's Not Out To Get You B-Sides"
+   },
+   "duration": 195,
+   "thumbnail": "https://yt3.googleusercontent.com/Xkq9-b7kxvvsMBVSvejaCwT7KJQBeRMpuyi-3cDfrl-SApNplSOcMfOXYwzYE8JY80n570_zVd8E5vFg=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "2R8j6ANmgP8",
+   "title": "Kick It",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_LxNEvHWaIOQ",
+    "name": "Rain in July"
+   },
+   "duration": 95,
+   "thumbnail": "https://yt3.googleusercontent.com/3ereth0kHmd2LVS0x1AQeLraJcfQ4Qjty5TFV-6-cRDA1eUVmSUZwQTfhurDrt3QzrzfxyLLuDd6uIg=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "veBa0ypruFg",
+   "title": "Quarry",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_LXWnnYQrdv0",
+    "name": "All Distortions Are Intentional"
+   },
+   "duration": 87,
+   "thumbnail": "https://yt3.googleusercontent.com/-q2OR1pXYW9r1VDjXXh5RyNMPfRXSFTBo0eZcTgdo6A7sFnewchj9Fa7VrBDSio80NkznVVhfCaa19NMzQ=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "0MGh8G6LoLg",
+   "title": "Welcome To Paradise",
+   "artist": "Neck Deep",
+   "artists": [
+    {
+     "artistId": "UCjseI_V8XR5PM7gxT-xJTwQ",
+     "name": "Neck Deep"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_Nf0eNiUhxx9",
+    "name": "Green Day: The Early Years (Covers & New Classics)"
+   },
+   "duration": 231,
+   "thumbnail": "https://yt3.googleusercontent.com/TCuQju5jx3pwI69qvOhhoF_QV6ymhu5tRK0n4z6ibspKy9Hc_tpAxMcXLG-TJ2GsznFOcXJN7hYFgEsp=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": true,
+   "kind": "TRACK"
+  },
+  {
+   "videoId": "eyYZEEY0Bic",
+   "title": "Neck Deep",
+   "artist": "Comet",
+   "artists": [
+    {
+     "artistId": "UClNeyvfA06isVCnZ7tRUtSw",
+     "name": "Comet"
+    }
+   ],
+   "album": {
+    "albumId": "MPREb_56RRzgxpE2i",
+    "name": "Neck Deep"
+   },
+   "duration": 283,
+   "thumbnail": "https://yt3.googleusercontent.com/6tf0mgkBUaV54OaG_Qz6ys-1sClcg__oSWSOjsgaWaQBQTFVeC64B7AJOU88QCM7xbTBKWCojrWONJ4=w360-h360-l90-rj",
+   "type": "SONG",
+   "explicit": false,
+   "kind": "TRACK"
+  }
+ ]
+}
